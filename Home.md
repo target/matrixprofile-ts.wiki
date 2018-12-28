@@ -6,4 +6,4 @@ Features to be included in matrixprofile-ts 0.0.3:
 
 2) Fixes to current Pytest suite (nothing impacting performance of v0.0.2)
 
-3) STOMP implementation (under development)
+3) STOMP implementation (under development -> see vanbenschoten/matrixprofile-ts for latest updates)
